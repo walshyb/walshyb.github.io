@@ -14,7 +14,7 @@ export default function Header() {
         </div>
         <div className="title-container">
           <h1>
-            <HeaderText text="Hi, I'm Brandon" />
+            <HeaderText text="Hi, I'm Blair" />
           </h1>
           <h2>
             <HeaderText text="Software Engineer" />
