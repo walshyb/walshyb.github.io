@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.0c9ced41.css",
-    "main.js": "/static/js/main.485f3895.js",
+    "main.js": "/static/js/main.2148c9e3.js",
     "static/js/453.2044cb14.chunk.js": "/static/js/453.2044cb14.chunk.js",
     "static/media/Stargirl-Base.ttf.cbdt.ttf": "/static/media/Stargirl-Base.ttf.cbdt.c6da89aaed7c10351447.ttf",
     "static/media/Stargirl-Base.ttf": "/static/media/Stargirl-Base.94cec6a5d77934f2a8d1.ttf",
@@ -23,11 +23,11 @@
     "static/media/wink.webp": "/static/media/wink.bfdb78bb7d0fd75747dd.webp",
     "index.html": "/index.html",
     "main.0c9ced41.css.map": "/static/css/main.0c9ced41.css.map",
-    "main.485f3895.js.map": "/static/js/main.485f3895.js.map",
+    "main.2148c9e3.js.map": "/static/js/main.2148c9e3.js.map",
     "453.2044cb14.chunk.js.map": "/static/js/453.2044cb14.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.0c9ced41.css",
-    "static/js/main.485f3895.js"
+    "static/js/main.2148c9e3.js"
   ]
 }
